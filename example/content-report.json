@@ -1,0 +1,22 @@
+{
+  "preserve_body_through": "{{REPORT_DATE}}",
+  "substitutions": {
+    "{{REPORT_TITLE}}": "Annual Garden Report",
+    "{{REPORT_DATE}}": "January 2030"
+  },
+  "body": [
+    {"type": "paragraph", "text": "Summary", "style": "Heading 1"},
+    {"type": "paragraph", "text": "The cover page before this one is template content that the generator kept. Everything from here on was written from this file."},
+    {"type": "paragraph", "text": "Findings", "style": "Heading 1"},
+    {"type": "list", "items": [
+      "The first finding.",
+      "The second finding.",
+      "The third finding."
+    ]},
+    {"type": "table", "rows": [
+      [{"text": "Item", "bold": true}, {"text": "Count", "bold": true}],
+      ["Beds planted", "12"],
+      ["Volunteers", "31"]
+    ]}
+  ]
+}

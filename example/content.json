@@ -1,0 +1,65 @@
+{
+  "substitutions": {
+    "{{REF}}": "Order 0000-A"
+  },
+  "body": [
+    {"type": "paragraph", "text": "January 15, 2030"},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "Pat Sample\nNorthside Community Garden\n200 Sample Avenue\nAnytown, ST 00000"},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "Re: Order 0000-A"},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "Dear Pat Sample:"},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "Thank you for your order. This letter confirms what we will deliver, when, and what we need from you beforehand. It runs to a second page on purpose: the first page shows the letterhead, and the second shows the running header with the order reference and the page number."},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "What we will deliver", "bold": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "table", "rows": [
+      [{"text": "Item", "bold": true}, {"text": "Quantity", "bold": true}, {"text": "Delivery", "bold": true}],
+      ["Raised bed kits, cedar", "12", "Week of February 4"],
+      ["Soil blend, cubic yards", "9", "Week of February 4"],
+      ["Drip irrigation sets", "12", "Week of February 18"],
+      ["Tool shed, flat-packed", "1", "Week of March 4"]
+    ]},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "What we need from you", "bold": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "paragraph", "text": "1. A delivery contact.", "bold": true, "keep_lines": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "paragraph", "text": "Someone must be on site to receive each delivery and sign for it. Please send us a name and a phone number for each of the three delivery weeks. If the same person covers all three, one name is enough.", "keep_lines": true},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "2. Access for the truck.", "bold": true, "keep_lines": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "paragraph", "text": "The soil arrives on a truck that needs a gate at least ten feet wide and firm ground to the drop point. If the garden's gate is narrower, tell us and we will send the soil in bags instead, which adds two working days.", "keep_lines": true},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "3. A level site for the shed.", "bold": true, "keep_lines": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "paragraph", "text": "The shed needs a level area eight feet by ten. We do not prepare the ground, but we are glad to look at photographs beforehand and say whether a site will do.", "keep_lines": true},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "4. Somewhere dry for the irrigation sets.", "bold": true, "keep_lines": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "paragraph", "text": "The irrigation sets come boxed and should be kept under cover until they are installed. A corner of a garage or a covered porch is enough.", "keep_lines": true},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "If any of the dates above do not suit you, write to us before January 25 and we will rearrange them. After that date the deliveries are booked with the carrier and changes take longer."},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "A few practical notes", "bold": true, "keep_with_next": true},
+    {"type": "blank", "keep_with_next": true},
+    {"type": "list", "items": [
+      "Each delivery is confirmed by phone the working day before.",
+      "Deliveries are made between 8 a.m. and noon.",
+      "Packaging can be left for collection at the next delivery."
+    ]},
+    {"type": "blank"},
+    {"type": "paragraph", "text": "We look forward to seeing the garden take shape."},
+    {"type": "blank"},
+    {"type": "keep_together", "blocks": [
+      {"type": "paragraph", "text": "Sincerely,"},
+      {"type": "blank", "count": 2},
+      {"type": "paragraph", "tab_stops_in": [3.0], "runs": [{"text": "\t", "underline": true}]},
+      {"type": "paragraph", "text": "A. Signer"},
+      {"type": "paragraph", "text": "Customer Service"},
+      {"type": "paragraph", "text": "Example Corporation"}
+    ]}
+  ]
+}
